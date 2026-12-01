@@ -33,7 +33,7 @@ PATH
       radius (~> 0.8)
       rails (~> 8.1.0)
       rake (< 14.0)
-      ransack (>= 4.2.1, < 5.1.0)
+      ransack (>= 4.2.1, < 6.2.0)
       rdoc (>= 5.1, < 9.0)
       roadie-rails
       rqrcode
@@ -151,7 +151,7 @@ GEM
     chunky_png (1.4.0)
     coderay (1.1.3)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     crass (1.0.8)
     css_parser (3.0.0)
       addressable
@@ -191,6 +191,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
+    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -233,7 +234,7 @@ GEM
       reline (>= 0.4.2)
     jsbundling-rails (1.3.1)
       railties (>= 6.0.0)
-    json (3.1.0)
+    json (3.2.0)
     kraken-io (0.1.3)
       activesupport
       httparty
@@ -386,9 +387,9 @@ GEM
       tsort (>= 0.2)
       zeitwerk (~> 2.6)
     rake (13.4.2)
-    ransack (5.0.2)
-      activerecord (>= 7.2)
-      activesupport (>= 7.2)
+    ransack (6.1.3)
+      activerecord (>= 8.1)
+      activesupport (>= 8.1)
       i18n
     rbs (4.2.0)
       logger
