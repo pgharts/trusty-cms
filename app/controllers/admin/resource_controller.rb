@@ -229,9 +229,8 @@ class Admin::ResourceController < ApplicationController
     flash.now[:error] = t('resource_controller.update_conflict', humanized_model_name: humanized_model_name)
   end
 
-  def clear_model_cache
-    Rails.cache.clear
-  end
+  # Hook for host apps to expire their own CMS-derived cache entries.
+  def clear_model_cache; end
 
   def format_symbol
     format.to_sym
